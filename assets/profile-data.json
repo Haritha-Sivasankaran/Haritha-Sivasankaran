@@ -2,7 +2,7 @@
   "username": "Haritha-Sivasankaran",
   "name": "Haritha Sivasankaran",
   "source_mode": "github-graphql",
-  "generated_at": "2026-11-28T12:26:58.405516+05:30",
+  "generated_at": "2026-11-29T01:12:26.963519+05:30",
   "timezone": "Asia/Kolkata",
   "contributions_365d": 605,
   "public_contributions": 121,
@@ -49,10 +49,6 @@
   ],
   "weekly_totals": [
     {
-      "start": "2026-09-06",
-      "total": 10
-    },
-    {
       "start": "2026-09-13",
       "total": 41
     },
@@ -95,6 +91,10 @@
     {
       "start": "2026-11-22",
       "total": 36
+    },
+    {
+      "start": "2026-11-29",
+      "total": 0
     }
   ],
   "longest_streak": 8,

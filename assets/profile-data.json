@@ -2,11 +2,11 @@
   "username": "Haritha-Sivasankaran",
   "name": "Haritha Sivasankaran",
   "source_mode": "github-graphql",
-  "generated_at": "2026-12-02T07:09:02.018657+05:30",
+  "generated_at": "2026-12-03T12:06:19.131902+05:30",
   "timezone": "Asia/Kolkata",
-  "contributions_365d": 606,
+  "contributions_365d": 609,
   "public_contributions": 121,
-  "private_contributions": 485,
+  "private_contributions": 488,
   "active_days": 61,
   "peak_day": 46,
   "public_repos": 11,
@@ -14,37 +14,37 @@
   "stars_earned": 2,
   "joined_year": 2021,
   "has_restricted_contributions": true,
-  "restricted_contributions": 485,
+  "restricted_contributions": 488,
   "language_breakdown": [
     {
       "name": "TypeScript",
-      "bytes": 753664,
-      "percent": 25.09
+      "bytes": 869461,
+      "percent": 26.49
     },
     {
       "name": "JavaScript",
       "bytes": 633289,
-      "percent": 21.08
+      "percent": 19.29
+    },
+    {
+      "name": "Python",
+      "bytes": 511955,
+      "percent": 15.6
     },
     {
       "name": "Jupyter Notebook",
       "bytes": 439263,
-      "percent": 14.62
+      "percent": 13.38
     },
     {
       "name": "Dart",
       "bytes": 410319,
-      "percent": 13.66
+      "percent": 12.5
     },
     {
       "name": "Java",
       "bytes": 388626,
-      "percent": 12.94
-    },
-    {
-      "name": "Python",
-      "bytes": 350155,
-      "percent": 11.66
+      "percent": 11.84
     }
   ],
   "weekly_totals": [
@@ -94,22 +94,22 @@
     },
     {
       "start": "2026-11-29",
-      "total": 1
+      "total": 4
     }
   ],
   "longest_streak": 8,
   "weekday_counts": [
     101,
     71,
-    51,
+    54,
     76,
     84,
     107,
     116
   ],
   "top_repo_name": "ruvo",
-  "top_repo_lang": "Java",
-  "top_track_name": "main.py",
+  "top_repo_lang": "Python",
+  "top_track_name": "Dockerfile",
   "focus_repo_name": "kosha",
   "focus_repo_lang": "Dart"
 }

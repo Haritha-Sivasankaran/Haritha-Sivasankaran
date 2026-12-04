@@ -2,49 +2,49 @@
   "username": "Haritha-Sivasankaran",
   "name": "Haritha Sivasankaran",
   "source_mode": "github-graphql",
-  "generated_at": "2026-12-03T12:06:19.131902+05:30",
+  "generated_at": "2026-12-04T13:06:54.677713+05:30",
   "timezone": "Asia/Kolkata",
-  "contributions_365d": 609,
+  "contributions_365d": 611,
   "public_contributions": 121,
-  "private_contributions": 488,
-  "active_days": 61,
+  "private_contributions": 490,
+  "active_days": 62,
   "peak_day": 46,
   "public_repos": 11,
   "private_repos": 11,
   "stars_earned": 2,
   "joined_year": 2021,
   "has_restricted_contributions": true,
-  "restricted_contributions": 488,
+  "restricted_contributions": 490,
   "language_breakdown": [
     {
       "name": "TypeScript",
-      "bytes": 869461,
-      "percent": 26.49
+      "bytes": 887803,
+      "percent": 26.9
     },
     {
       "name": "JavaScript",
       "bytes": 633289,
-      "percent": 19.29
+      "percent": 19.19
     },
     {
       "name": "Python",
       "bytes": 511955,
-      "percent": 15.6
+      "percent": 15.51
     },
     {
       "name": "Jupyter Notebook",
       "bytes": 439263,
-      "percent": 13.38
+      "percent": 13.31
     },
     {
       "name": "Dart",
       "bytes": 410319,
-      "percent": 12.5
+      "percent": 12.43
     },
     {
       "name": "Java",
       "bytes": 388626,
-      "percent": 11.84
+      "percent": 11.77
     }
   ],
   "weekly_totals": [
@@ -94,7 +94,7 @@
     },
     {
       "start": "2026-11-29",
-      "total": 4
+      "total": 6
     }
   ],
   "longest_streak": 8,
@@ -102,7 +102,7 @@
     101,
     71,
     54,
-    76,
+    78,
     84,
     107,
     116

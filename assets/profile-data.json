@@ -2,19 +2,19 @@
   "username": "Haritha-Sivasankaran",
   "name": "Haritha Sivasankaran",
   "source_mode": "github-graphql",
-  "generated_at": "2026-12-05T12:15:33.774501+05:30",
+  "generated_at": "2026-12-06T01:33:32.748423+05:30",
   "timezone": "Asia/Kolkata",
-  "contributions_365d": 613,
+  "contributions_365d": 631,
   "public_contributions": 121,
-  "private_contributions": 492,
-  "active_days": 64,
+  "private_contributions": 510,
+  "active_days": 65,
   "peak_day": 46,
   "public_repos": 11,
   "private_repos": 11,
   "stars_earned": 2,
   "joined_year": 2021,
   "has_restricted_contributions": true,
-  "restricted_contributions": 492,
+  "restricted_contributions": 510,
   "language_breakdown": [
     {
       "name": "TypeScript",
@@ -48,10 +48,6 @@
     }
   ],
   "weekly_totals": [
-    {
-      "start": "2026-09-13",
-      "total": 41
-    },
     {
       "start": "2026-09-20",
       "total": 30
@@ -94,7 +90,11 @@
     },
     {
       "start": "2026-11-29",
-      "total": 8
+      "total": 9
+    },
+    {
+      "start": "2026-12-06",
+      "total": 17
     }
   ],
   "longest_streak": 8,
@@ -104,8 +104,8 @@
     54,
     78,
     85,
-    108,
-    116
+    109,
+    133
   ],
   "top_repo_name": "ruvo",
   "top_repo_lang": "Python",

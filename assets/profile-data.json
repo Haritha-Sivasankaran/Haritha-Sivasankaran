@@ -2,49 +2,49 @@
   "username": "Haritha-Sivasankaran",
   "name": "Haritha Sivasankaran",
   "source_mode": "github-graphql",
-  "generated_at": "2026-12-06T12:03:07.388117+05:30",
+  "generated_at": "2026-12-07T01:33:07.359178+05:30",
   "timezone": "Asia/Kolkata",
-  "contributions_365d": 631,
-  "public_contributions": 121,
-  "private_contributions": 510,
-  "active_days": 65,
+  "contributions_365d": 629,
+  "public_contributions": 108,
+  "private_contributions": 521,
+  "active_days": 64,
   "peak_day": 46,
-  "public_repos": 11,
+  "public_repos": 10,
   "private_repos": 11,
   "stars_earned": 2,
   "joined_year": 2021,
   "has_restricted_contributions": true,
-  "restricted_contributions": 510,
+  "restricted_contributions": 521,
   "language_breakdown": [
     {
       "name": "TypeScript",
-      "bytes": 939871,
-      "percent": 27.97
+      "bytes": 951357,
+      "percent": 28.98
     },
     {
       "name": "JavaScript",
       "bytes": 633834,
-      "percent": 18.86
+      "percent": 19.31
     },
     {
       "name": "Python",
       "bytes": 519143,
-      "percent": 15.45
+      "percent": 15.81
     },
     {
       "name": "Jupyter Notebook",
       "bytes": 439263,
-      "percent": 13.07
+      "percent": 13.38
     },
     {
       "name": "Dart",
       "bytes": 410319,
-      "percent": 12.21
+      "percent": 12.5
     },
     {
       "name": "Java",
-      "bytes": 388626,
-      "percent": 11.56
+      "bytes": 299696,
+      "percent": 9.13
     }
   ],
   "weekly_totals": [
@@ -94,22 +94,22 @@
     },
     {
       "start": "2026-12-06",
-      "total": 17
+      "total": 31
     }
   ],
   "longest_streak": 8,
   "weekday_counts": [
-    101,
+    99,
     71,
     54,
     78,
-    85,
+    78,
     109,
-    133
+    140
   ],
-  "top_repo_name": "ruvo",
-  "top_repo_lang": "TypeScript",
-  "top_track_name": "Dockerfile",
-  "focus_repo_name": "kosha",
-  "focus_repo_lang": "Dart"
+  "top_repo_name": "kaasly",
+  "top_repo_lang": "Dart",
+  "top_track_name": "LICENSE",
+  "focus_repo_name": "ruvo",
+  "focus_repo_lang": "TypeScript"
 }

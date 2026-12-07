@@ -2,7 +2,7 @@
   "username": "Haritha-Sivasankaran",
   "name": "Haritha Sivasankaran",
   "source_mode": "github-graphql",
-  "generated_at": "2026-12-07T01:33:07.359178+05:30",
+  "generated_at": "2026-12-07T12:32:49.740642+05:30",
   "timezone": "Asia/Kolkata",
   "contributions_365d": 629,
   "public_contributions": 108,
@@ -28,7 +28,7 @@
     },
     {
       "name": "Python",
-      "bytes": 519143,
+      "bytes": 519154,
       "percent": 15.81
     },
     {
@@ -38,7 +38,7 @@
     },
     {
       "name": "Dart",
-      "bytes": 410319,
+      "bytes": 410493,
       "percent": 12.5
     },
     {

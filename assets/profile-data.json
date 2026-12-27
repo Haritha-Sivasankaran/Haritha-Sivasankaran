@@ -2,10 +2,10 @@
   "username": "Haritha-Sivasankaran",
   "name": "Haritha Sivasankaran",
   "source_mode": "github-graphql",
-  "generated_at": "2026-12-27T10:24:26.813711+05:30",
+  "generated_at": "2026-12-27T18:21:10.154637+05:30",
   "timezone": "Asia/Kolkata",
-  "contributions_365d": 656,
-  "public_contributions": 135,
+  "contributions_365d": 680,
+  "public_contributions": 159,
   "private_contributions": 521,
   "active_days": 67,
   "peak_day": 46,
@@ -19,32 +19,32 @@
     {
       "name": "TypeScript",
       "bytes": 951357,
-      "percent": 28.13
+      "percent": 27.19
     },
     {
       "name": "JavaScript",
-      "bytes": 733081,
-      "percent": 21.67
+      "bytes": 849211,
+      "percent": 24.27
     },
     {
       "name": "Python",
       "bytes": 519154,
-      "percent": 15.35
+      "percent": 14.84
     },
     {
       "name": "Jupyter Notebook",
       "bytes": 439263,
-      "percent": 12.99
+      "percent": 12.56
     },
     {
       "name": "Dart",
       "bytes": 410493,
-      "percent": 12.14
+      "percent": 11.73
     },
     {
       "name": "Java",
       "bytes": 299696,
-      "percent": 8.86
+      "percent": 8.57
     }
   ],
   "weekly_totals": [
@@ -94,7 +94,7 @@
     },
     {
       "start": "2026-12-27",
-      "total": 14
+      "total": 38
     }
   ],
   "longest_streak": 8,
@@ -105,7 +105,7 @@
     78,
     87,
     113,
-    154
+    178
   ],
   "top_repo_name": "kaasly",
   "top_repo_lang": "Dart",
